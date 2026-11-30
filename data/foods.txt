@@ -1,0 +1,3 @@
+Perishable|FOOD1796035809618|Grey Gose|Other|1.0|2026-12-15
+Perishable|FOOD1796036278816|Rose Berry Gold|Cooked Meals|5.0|2026-12-15
+Perishable|FOOD1796038141613|Absolute vodka|Other|9.0|2026-11-30
